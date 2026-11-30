@@ -214,7 +214,18 @@ body:not(.eng) .en{display:none}body.eng .ms{display:none}
 .kad.rukun{margin:10px 0;padding:12px 14px;font-size:15px}.kad.rukun>div{margin:4px 0}
 @media(max-width:620px){.c{white-space:normal}}
 #kulit h1{font-size:clamp(30px,9vw,72px)}
-#nav button span{color:inherit;font-size:inherit}
+#nav button span{font-size:inherit;color:inherit;margin:0}
+/* penyelarasan siri (30 Nov 2026) */
+body #kulit .siri{white-space:nowrap;padding:0 4px;font-size:clamp(8.4px,2.65vw,12px);letter-spacing:clamp(.02em,calc((100vw - 320px)*.011),.28em)}
+@media(max-width:340px){body #kulit .siri{font-size:9px;letter-spacing:0}}
+body #kulit .siri .en{font-size:clamp(9.6px,2.82vw,12px)}
+.kredit{text-align:center;font-size:13px;color:var(--soft);margin:14px 0 0}
+.kredit span span{white-space:nowrap}
+#kuiz{scroll-margin-top:70px}
+.petik,.arj,.um,#alat .ar,#butir h3 .ar,summary .ar{font-family:"Amiri","Noto Naskh Arabic","Geeza Pro","Traditional Arabic",serif}
+.qv{font-family:"Hafs","Amiri",serif}
+main{overflow-x:clip}
+#ulangKuiz{display:block;margin:10px auto 0;border:0;border-radius:999px;padding:9px 20px;font-weight:800;font-size:15px;font-family:inherit;background:var(--teal);color:#fff;cursor:pointer}
 </style>
 </head>
 <body class="kulit">
@@ -229,7 +240,7 @@ body:not(.eng) .en{display:none}body.eng .ms{display:none}
   <div class="bhs bhsK"><button data-l="ms">BM</button><button data-l="en">EN</button></div>
   <span class="tanya" style="top:4%;left:6%">كَ</span>
   <span class="tanya" style="bottom:2%;right:5%;animation-delay:-4s;font-size:300px">كَ</span>
-  <div class="siri"><span class="ms">Keajaiban Bahasa Al-Quran · Balāghah Mudah</span><span class="en" lang="en">The Wonders of the Qur’an’s Language · Balāghah Made Easy</span></div>
+  <div class="siri"><span class="ms">Keajaiban Bahasa Al-Quran · Balāghah Mudah</span><span class="en" lang="en">The Qur’an’s Language · Balāghah Made Easy</span></div>
   <div class="bulat">كَ</div>
   <h1><span class="ms">Apabila <span class="nb">Al-Quran</span> <em>Mengumpamakan</em></span><span class="en" lang="en">When the <span class="nb">Qur’an</span> <em>Draws a Likeness</em></span></h1>
   <div class="ar arj">التَّشْبِيهُ فِي الْقُرْآنِ</div>
@@ -374,6 +385,7 @@ body:not(.eng) .en{display:none}body.eng .ms{display:none}
   </ol>
   <div class="kad ungu"><div class="ms"><b>Nota ketelusan.</b> Bahagian bertanda <i>“Renungan kami”</i> ialah tadabbur penyusun. Jika kata ulama dibawa di dalamnya, namanya disebut dan sumbernya ada pada baris “Sandaran”; selebihnya kata penyusun, bukan tafsir. Dalam kotak “Tadabbur”, kata ulama disebut bersama namanya dan sumbernya; ayat selepas “Untuk hati” ialah renungan penyusun. Label jenis tashbīh yang ditanda “klasifikasi penyusun” ialah pengelasan penyusun berdasarkan takrif al-Hāshimī, bukan kata mufassir. Petikan kitab disalin daripada al-Maktabah ash-Shāmilah dan hurufnya tidak diubah, kecuali yā’ akhir yang dicetak tanpa titik dalam «أَيُّ» (al-Kashshāf 1/81); ia ditulis dengan titik supaya mudah dibaca. Dua baris cetakan yang jelas tersilap dibetulkan («بِالْوَرْدِ», «يَحْسَبُونَهَا»). Sebahagian petikan sudah berbaris dalam cetakan; selebihnya dibariskan oleh AtTartil untuk memudahkan bacaan. Kata-kata ayat al-Quran di dalam petikan ditulis dengan rasm mushaf dalam tanda ﴿ ﴾. Nombor jilid dan halaman mengikut cetakan yang dilaporkan oleh Shamela.</div><div class="en" lang="en"><b>A note on transparency.</b> The parts marked <i>“Our reflection”</i> are the compiler’s tadabbur. Where a scholar’s words are brought in, he is named and the source is on the “Source” line; the rest is the compiler’s, not tafsir. In the “Tadabbur” boxes, a scholar’s words are given with his name and source; the sentence after “For the heart” is the compiler’s reflection. Labels for the kind of tashbīh marked “compiler’s classification” are the compiler’s, based on al-Hāshimī’s definitions, not the words of a commentator. The book quotations are copied from al-Maktabah ash-Shāmilah and their letters were not changed, except that a final yā’ printed without dots in «أَيُّ» (al-Kashshāf 1/81) is written with its dots to make it easier to read. Two printed vowel marks that are clearly mistaken have been corrected. Some quotations are already vowelled in the printed edition; the rest were vowelled by AtTartil to make reading easier. Qur’anic words inside the quotations are written in mushaf script within ﴿ ﴾. Volume and page numbers follow the editions reported by Shamela.</div></div>
   <p style="text-align:center;margin-top:26px" class="ar petik">وَٱللَّهُ أَعْلَمُ</p>
+  <p class="kredit"><span class="ms"><span>AtTartil Quranic Institute, Singapura</span> · <span>Disusun oleh Ustaz Zulkiflee Bachik</span></span><span class="en" lang="en"><span>AtTartil Quranic Institute, Singapore</span> · <span>Compiled by Ustaz Zulkiflee Bachik</span></span></p>
 </section>
 
 </main>
@@ -486,7 +498,7 @@ const TJ=[
  `az-Zamakhsharī 1/230; ar-Rāzī 5/269`,`az-Zamakhsharī 1/230; ar-Rāzī 5/269`,[2,4],
  [`<span class="tag">Khilāf ulama</span><p style="margin:8px 0 0">Az-Zamakhsharī dan ar-Rāzī menamakannya tashbīh. Ibn ‘Āshūr pula menamakannya isti‘ārah (memakai satu kata bagi makna lain kerana ada persamaan), dengan titik persamaannya ialah rapatnya hubungan pada waktu itu. Kata beliau, orang Arab sudah memakai kata kerja «lābasa» bagi makna “bersatu rapat”, lalu al-Quran menghidupkan semula makna itu sebagai isti‘ārah yang baharu.<sup><a href="#r3" data-r>3</a></sup></p>`,
   `<span class="tag">The scholars differ</span><p style="margin:8px 0 0">Az-Zamakhsharī and ar-Rāzī call it a tashbīh. Ibn ‘Āshūr, however, calls it an isti‘ārah (using a word for another meaning because of a likeness between them), the common ground being how close the bond is at that time. He says the Arabs already used the verb “lābasa” for close union, and the Qur’an brought this back to life as a fresh isti‘ārah.<sup><a href="#r3" data-r>3</a></sup></p>`,
-  `<div class="ar petik">فَقَوْلُهُ تَعَالَى: ﴿هُنَّ لِبَاسٞ لَّكُمۡ﴾ اسْتِعَارَةٌ بِجَامِعِ شِدَّةِ الِاتِّصَالِ حِينَئِذٍ وَهِيَ اسْتِعَارَةٌ أَحْيَاهَا الْقُرْآنُ</div><p class="kecil" style="margin:0">Ibn ‘Āshūr 2/182</p>`]],
+  `<div class="ar petik">فَقَوْلُهُ تَعَالَى: <span class="qv">﴿هُنَّ لِبَاسٞ لَّكُمۡ﴾</span> اسْتِعَارَةٌ بِجَامِعِ شِدَّةِ الِاتِّصَالِ حِينَئِذٍ وَهِيَ اسْتِعَارَةٌ أَحْيَاهَا الْقُرْآنُ</div><p class="kecil" style="margin:0">Ibn ‘Āshūr 2/182</p>`]],
 [`Seperti yakut dan marjan`,`Like rubies and coral`,`Pujian yang membangkitkan rindu (ar-Raḥmān 58)`,`Praise that stirs longing (ar-Raḥmān 58)`,`#8f5a00`,[`rahman58`],`كَأَنَّهُنَّ ٱلۡيَاقُوتُ وَٱلۡمَرۡجَانُ`,`<div class="ar petik">وَوَجْهُ الشَّبَهِ بِالْيَاقُوتِ وَالْمَرْجَانِ فِي لَوْنِ الْحُمْرَةِ الْمَحْمُودَةِ، أَيْ حُمْرَةِ الْخُدُودِ كَمَا يُشَبَّهُ الْخَدُّ بِالْوَرْدِ</div><div class="ar petik">وَيَجُوزُ أَنْ يَكُونَ التَّشْبِيهُ بِهِمَا فِي الصَّفَاءِ وَاللَّمَعَانِ</div>`,
  `Siapakah «-hunna» (mereka)? Mereka ialah «qāṣirāt aṭ-ṭarf» yang disebut dalam ayat 56, iaitu bidadari syurga. Apakah persamaannya dengan yāqūt (permata delima) dan marjan? Ayat tidak menyebutnya. Ibn ‘Āshūr berkata, persamaannya ialah warna merah yang terpuji, iaitu merah pipi, sebagaimana pipi diumpamakan dengan bunga mawar. Kata beliau lagi, perumpamaan itu boleh juga pada kejernihan dan kilauan.<sup><a href="#r3" data-r>3</a></sup> Kata as-Sa‘dī pula: kerana kejernihan mereka, keindahan rupa mereka dan seri mereka.<sup><a href="#r5" data-r>5</a></sup>`,
  `Who are “-hunna” (they)? They are the “qāṣirāt aṭ-ṭarf” mentioned in verse 56, the maidens of Paradise. What do they share with rubies and coral? The verse does not state it. Ibn ‘Āshūr says the shared quality is a praiseworthy red, the red of the cheeks, just as a cheek is likened to a rose. He adds that the likeness may also lie in clarity and lustre.<sup><a href="#r3" data-r>3</a></sup> As-Sa‘dī says: because of their clarity, the beauty of their looks and their radiance.<sup><a href="#r5" data-r>5</a></sup>`,
@@ -591,7 +603,7 @@ let betul=0,siap=0;
 $('#kuiz').innerHTML=KZ.map((k,i)=>`<div class="soal kad" data-i="${i}"><p>${i+1}. ${T(arab(k[0]),arab(KZE[i][0]))}</p>${k[1].map((o,j)=>`<button data-j="${j}">${T(arab(o),arab(KZE[i][1][j]))}</button>`).join('')}<div class="ulas">${T(arab(k[3]),arab(KZE[i][2]))}</div></div>`).join('');
 $$('#kuiz .soal').forEach(s=>s.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(s.classList.contains('jawab'))return;const k=KZ[+s.dataset.i];s.classList.add('jawab');siap++;nb(s);
  if(+b.dataset.j==k[2]){b.classList.add('betul');betul++}else{b.classList.add('salah');s.querySelectorAll('button')[k[2]].classList.add('betul')}
- if(siap==KZ.length)$('#markah').innerHTML=T(`Markah anda: ${betul} / ${KZ.length} ${betul==KZ.length?'· Mumtāz (cemerlang)!':betul>=3?'· Bagus, teruskan!':'· Ulang kaji dan cuba lagi.'}`,`Your score: ${betul} / ${KZ.length} ${betul==KZ.length?'· Mumtāz (excellent)!':betul>=3?'· Good, keep going!':'· Revise and try again.'}`)}));
+ if(siap==KZ.length)$('#markah').innerHTML=T(`Markah anda: ${betul} / ${KZ.length} ${betul==KZ.length?'· Mumtāz (cemerlang)!':betul>=3?'· Bagus, teruskan!':'· Ulang kaji dan cuba lagi.'}`,`Your score: ${betul} / ${KZ.length} ${betul==KZ.length?'· Mumtāz (excellent)!':betul>=3?'· Good, keep going!':'· Revise and try again.'}`)+`<button id="ulangKuiz" type="button">↻ ${T('Cuba lagi','Try again')}</button>`;const u=$('#ulangKuiz');if(u)u.onclick=()=>{betul=0;siap=0;$$('#kuiz .soal').forEach(q=>{q.classList.remove('jawab');q.querySelectorAll('button').forEach(x=>x.classList.remove('betul','salah'))});$('#markah').innerHTML='';$('#kuiz').scrollIntoView({behavior:'smooth',block:'start'})}}));
 
 /* navigasi */
 const P=$$('.pg');let n=0;
