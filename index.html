@@ -430,7 +430,7 @@ const UMP=[
  `Two old friends`,`“Their friendship is like a deep-rooted tree.”`,`Not just one quality: firm roots, a tree that stays standing. One <b>whole picture</b> is set against another.`],
 [`Rakan yang mengecewakan`,`“Badannya besar macam tiang, tapi tak boleh diharap.”`,`Rupa yang besar, tetapi <b>kosong daripada manfaat</b>. Perumpamaan ini memuji rupa dan mencela isinya sekali gus.`,
  `A friend who lets you down`,`“He’s built like a pillar, but you can’t rely on him.”`,`A big build, but <b>empty of use</b>. The likeness praises the outside and faults the inside at once.`],
-[`Anak bercerita tentang ayahnya`,`“Ayah ialah payung keluarga.”`,`Tiada “macam” atau “seperti”, dan persamaannya tidak disebut. <b>Alat dan persamaan dibuang</b>, maka perumpamaan terasa lebih kuat: ayah seolah-olah payung itu sendiri.`,
+[`Anak bercerita tentang ayahnya`,`“Ayah ialah payung keluarga.”`,`Tiada “macam” atau “seperti”, dan persamaannya tidak disebut. <b>Alat dan persamaan tidak disebut</b>, maka perumpamaan terasa lebih kuat: ayah seolah-olah payung itu sendiri.`,
  `A child talking about his father`,`“Dad is the family’s umbrella.”`,`No “like” or “as”, and the shared quality is not said. <b>The word of comparison and the shared quality are dropped</b>, so the likeness feels stronger: as if Dad were the umbrella itself.`]];
 $('#balik').innerHTML=UMP.map(u=>`<button><span class="w">${T(u[0],u[3])}</span><span class="q">${T(u[1],u[4])}</span><span class="p">${T('Tekan untuk lihat rukunnya','Tap to see its pillars')}</span><span class="j">${T(u[2],u[5])}</span></button>`).join('');
 $$('#balik button').forEach(b=>b.onclick=()=>b.classList.toggle('buka'));
